@@ -1,3 +1,3 @@
-# [Joshua Usheninte Dangana](https://usheninte.online)
+# [Nullnow Computing](https://null.com.ng)
 
 Information Technology Services
