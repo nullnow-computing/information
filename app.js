@@ -398,7 +398,9 @@
       const target = e.target;
       const isInteractive =
         target instanceof Element &&
-        target.closest("a, button, .project-card, .spec-card, .stack-badge");
+        target.closest(
+          "a, button, .project-card, .spec-card, .team-card, .stack-badge",
+        );
       const isText =
         !isInteractive &&
         target instanceof Element &&
